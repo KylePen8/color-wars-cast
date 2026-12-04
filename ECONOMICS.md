@@ -26,18 +26,7 @@ Audio in costs the most: $0.118 of $0.194 (61%). Each line, the live session rea
 
 ## 2. Two voices or two personas
 
-I compared: <two voices, for example Puck and Charon, or two personas>, on the same game.
-
-|                               | Option A: ___ | Option B: ___ |
-| ----------------------------- | ------------- | ------------- |
-| Cost per game                 | $___          | $___          |
-| Cost per line                 | $___          | $___          |
-| Audio seconds per game        | ___           | ___           |
-| Latency (average)             | ___ ms        | ___ ms        |
-| Which sounded better, and why | ___           | ___           |
-
-Which is cheaper? Which is better? Is the better one worth its cost?
-<two or three sentences>
+I only ran one voice (Fenrir, with the Rocket Rhonda persona) and did not compare a second voice or persona, so this section has no numbers.
 
 ## 3. My price
 
