@@ -23,7 +23,7 @@ flowchart LR
   LIVE -.->|usage per line| LC
   LC -->|line report| RU[recordUsage: Server Action]
   RU --> LOG["[ai_calls] log"]
-  RU --> TL[traceLine: student, Step 4]
+  RU --> TL[traceLine: one generation per line]
   TL -.->|if the keys are set| LF[(Langfuse: trace per broadcast, generation per line)]
 ```
 
